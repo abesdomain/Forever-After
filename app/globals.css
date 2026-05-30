@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bg-cream { background-color: #FFFBF5; }
+.bg-blush { background-color: #E89B9B; }
+.text-blush { color: #E89B9B; }
+.text-charcoal { color: #2B2B2B; }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background: white;
+  color: #2b2b2b;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
